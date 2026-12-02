@@ -1,0 +1,6 @@
+{
+  "name": "Thermal Lattice Studio",
+  "description": "Industrial Lattice Boltzmann Method (LBM) thermal and airflow CFD simulator for electrical panels and enclosures with interactive thermal probing and 2D/3D CHT visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
